@@ -1,0 +1,25 @@
+[Message:   BepInEx] BepInEx 5.4.23.6 - ObraDinn (10/25/2024 3:37:03 AM)
+[Info   :   BepInEx] Running under Unity v2017.4.37.7911061
+[Info   :   BepInEx] CLR runtime version: 2.0.50727.1433
+[Info   :   BepInEx] Supports SRE: True
+[Info   :   BepInEx] System platform: Windows
+[Message:   BepInEx] Preloader started
+[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.Preloader 5.4.23.6]
+[Info   :   BepInEx] 1 patcher plugin loaded
+[Info   :   BepInEx] Patching [UnityEngine.CoreModule] with [BepInEx.Chainloader]
+[Message:   BepInEx] Preloader finished
+[Warning:  HarmonyX] AccessTools.Property: Could not find property for type UnityEngine.Application and name isBatchMode
+[Message:   BepInEx] Chainloader ready
+[Message:   BepInEx] Chainloader started
+[Info   :   BepInEx] 1 plugin to load
+[Info   :   BepInEx] Loading [ObraDinnMP 0.1.0]
+[Info   :ObraDinnMP] ObraDinnMP v0.1.0 initialized.
+[Message:   BepInEx] Chainloader startup complete
+[Info   :   Console] Searching for compatible XInput library...
+[Info   :   Console] Found Xinput1_4.dll.
+[Info   :ObraDinnMP] Hosting on port 7777
+[Info   :ObraDinnMP] Peer 1 TCP connected; awaiting handshake.
+[Info   :ObraDinnMP] Peer 1 (Host) joined.
+[Info   :ObraDinnMP] Hosting on port 7777
+[Info   :ObraDinnMP] Peer 1 TCP connected; awaiting handshake.
+[Info   :ObraDinnMP] Peer 1 (yes) joined.

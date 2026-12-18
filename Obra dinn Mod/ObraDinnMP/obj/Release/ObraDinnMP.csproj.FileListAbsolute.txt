@@ -1,0 +1,7 @@
+C:\Users\tanis\Desktop\My Files\ObraDinn\Obra dinn Mod\ObraDinnMP\bin\Release\ObraDinnMP.dll
+C:\Users\tanis\Desktop\My Files\ObraDinn\Obra dinn Mod\ObraDinnMP\bin\Release\ObraDinnMP.pdb
+C:\Users\tanis\Desktop\My Files\ObraDinn\Obra dinn Mod\ObraDinnMP\obj\Release\ObraDinnMP.csproj.AssemblyReference.cache
+C:\Users\tanis\Desktop\My Files\ObraDinn\Obra dinn Mod\ObraDinnMP\obj\Release\ObraDinnMP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanis\Desktop\My Files\ObraDinn\Obra dinn Mod\ObraDinnMP\obj\Release\ObraDinnMP.csproj.CoreCompileInputs.cache
+C:\Users\tanis\Desktop\My Files\ObraDinn\Obra dinn Mod\ObraDinnMP\obj\Release\ObraDinnMP.dll
+C:\Users\tanis\Desktop\My Files\ObraDinn\Obra dinn Mod\ObraDinnMP\obj\Release\ObraDinnMP.pdb
